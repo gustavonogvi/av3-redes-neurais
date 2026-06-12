@@ -1,0 +1,36 @@
+# === Claude Code (uso local, não vai pro GitHub) ===
+.claude/
+CLAUDE.md
+
+# === Ambiente Python ===
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# === Dataset (não versionar imagens) ===
+data/
+
+# === Modelos treinados (podem ser grandes) ===
+models/
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+
+# === Outputs temporários ===
+reports/figures/
+*.log
+*.csv
+
+# === IDE / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
